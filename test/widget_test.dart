@@ -7,7 +7,7 @@ void main() {
     WidgetTester tester,
   ) async {
     // Build our app
-    await tester.pumpWidget(const MyApp());
+    await tester.pumpWidget(const MovieApp());
 
     // Verify that the app title "MovieX" is displayed
     expect(find.text('MovieX'), findsOneWidget);

@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# Custom: Bảo mật API Keys và cấu hình nhạy cảm
+lib/firebase_options.dart
+lib/constants/api_constants.dart
+.env
